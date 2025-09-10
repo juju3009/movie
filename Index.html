@@ -8,7 +8,7 @@
 </head>
 <body class="min-h-screen bg-gradient-to-br from-gray-900 to-gray-700 text-white flex flex-col items-center p-6">
 
-  <h1 class="text-4xl font-bold text-yellow-400 drop-shadow-lg mb-8">🎬 Movie Search</h1>
+  <h1 class="text-4xl font-bold text-yellow-400 drop-shadow-lg mb-8"> Movie Search</h1>
 
   <!-- Search Bar -->
   <div class="flex gap-2 w-full max-w-lg mb-6">
@@ -33,7 +33,7 @@
         return;
       }
 
-      resultDiv.innerHTML = `<p class="text-gray-300">Loading...</p>`;
+      resultDiv.innerHTML = `<p class="text-gray-500">Loading...</p>`;
 
       try {
         // First fetch: search movies
@@ -48,7 +48,7 @@
         }
       } catch (error) {
         console.log("Error:", error);
-        resultDiv.innerHTML = `<p class="text-red-400">Something went wrong. Try again.</p>`;
+        resultDiv.innerHTML = `<p class="text-blue-400">Something went wrong. Try again.</p>`;
       }
     }
 
@@ -68,10 +68,10 @@
       document.getElementById("result").innerHTML = `
         <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-gray-600 p-6">
           <h2 class="text-2xl font-bold mb-2 text-yellow-400">${movie.Title} (${movie.Year})</h2>
-          <p><span class="font-semibold">🎭 Genre:</span> ${movie.Genre}</p>
-          <p><span class="font-semibold">🎬 Director:</span> ${movie.Director}</p>
-          <p><span class="font-semibold">⭐ Actors:</span> ${movie.Actors}</p>
-          <p><span class="font-semibold">📊 IMDB Rating:</span> ${movie.imdbRating}</p>
+          <p><span class="font-semibold"> Genre:</span> ${movie.Genre}</p>
+          <p><span class="font-semibold"> Director:</span> ${movie.Director}</p>
+          <p><span class="font-semibold"> Actors:</span> ${movie.Actors}</p>
+          <p><span class="font-semibold"> IMDB Rating:</span> ${movie.imdbRating}</p>
           <img src="${movie.Poster !== "N/A" ? movie.Poster : "https://via.placeholder.com/200"}" 
                alt="Poster" 
                class="mt-4 rounded-lg shadow-md mx-auto">
